@@ -1,0 +1,105 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"]</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #333;
+        }
+
+        header {
+            background: #004aad;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        main {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            height: 70vh;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.2rem;
+        }
+
+        a {
+            text-decoration: none;
+            font-weight: bold;
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        .btn-primary {
+            background: #007bff;
+            color: white;
+        }
+
+        .btn-success {
+            background: #28a745;
+            color: white;
+        }
+
+        .btn-info {
+            background: #17a2b8;
+            color: white;
+        }
+
+        a:hover {
+            opacity: 0.85;
+        }
+
+        footer {
+            background: #eee;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9rem;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Disaster Alleviation Foundation</h2>
+    </header>
+
+    <main>
+        <h1>Welcome</h1>
+        <p>Use the links below to get started:</p>
+
+        <a class="btn-primary m-2" asp-controller="IncidentReports" asp-action="Create">
+            Add a Report
+        </a>
+        <a class="btn-success m-2" asp-controller="Donations" asp-action="Create">
+            Add a Donation
+        </a>
+        <a class="btn-info m-2" asp-controller="Volunteers" asp-action="Create">
+            Register as Volunteer
+        </a>
+    </main>
+
+    <footer>
+        &copy; 2025 Disaster Alleviation Foundation. All rights reserved.
+    </footer>
+</body>
+</html>
